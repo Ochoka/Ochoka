@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Wesley O. Choka</h1>
-<h3 align="center">Data Analyst | Web Scraping Specialist | FullStack Developer</h3>
+<h1 align="center">Hi 👋, I'm Wesley Otieno Choka</h1>
+<h3 align="center">Partner, Research, Data & MEL at Quantec Insight | Web Developer</h3>
 
 <img align="right" alt="Coding" width="400" src="wes.gif">
 
@@ -57,7 +57,7 @@
 
 <p align="left">
 <a href="https://linkedin.com/in/wesley-ochoka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="wesley-ochoka" height="30" width="40" /></a>
-<a href="https://ochoka.github.io/CV/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub Portfolio" height="30" width="40" /></a>
+<a href="https://ochoka.github.io/wesley-choka/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub Portfolio" height="30" width="40" /></a>
 </p>
 
 ---
