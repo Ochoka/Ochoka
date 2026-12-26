@@ -41,7 +41,6 @@
 ## 📌 Featured Projects  
 
 ### 📊 Data Analytics & Visualization  
-- **[Customer Segmentation with Python](https://github.com/ochoka/customer-segmentation)** - Clustering analysis on customer behavior using Python, Pandas, and Scikit-learn.  
 - **[Sentiment Analysis on Product Reviews](https://github.com/ochoka/sentiment-analysis)** - Using NLP to analyze customer feedback and trends.  
 
 ### 🕷️ Web Scraping & Automation  
